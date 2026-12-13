@@ -3,12 +3,16 @@
 从二轮车/换电柜 BMS(iBMS)通信测试,迁移到汽车 ECU 测试(BMS 方向优先)的学习仓库。
 既是我自己的知识体系,也是求职时的作品展示。
 
-| 目录 | 内容 | 是否适合公开 |
+> **可见性策略**:仓库保持 **Private**——先自己吃透内容、跑熟实验、把笔记打磨到不心虚;
+> 求职投递启动前(约 2 月底)在 GitHub 设置页一键转 Public,届时再把仓库链接放上简历。
+> 私密期间简历不放 GitHub 链接;需要展示时,面试现场打开本地仓库演示即可。
+
+| 目录 | 内容 | 公开策略 |
 |---|---|---|
-| docs/ | CAN / UDS / ISO-TP / Modbus↔UDS 映射 / OTA↔UDS 映射 等知识笔记 | 适合,是作品的一部分 |
-| labs/ | 可运行的协议实验脚本,python-can 虚拟总线,无需真实硬件 | 适合 |
-| career/ | 8 周路线图、面试话术 | 适合 |
-| career/resume-*.md | 简历(含个人信息) | 不适合,已被 .gitignore 排除 |
+| docs/ | CAN / UDS / ISO-TP / Modbus↔UDS / OTA↔UDS 知识笔记 | 随仓库转 Public 时一起公开 |
+| labs/ | 可运行协议实验脚本,python-can 虚拟总线,无需真实硬件 | 同上,作品核心 |
+| career/ | 8 周路线图、面试话术 | 同上 |
+| career/resume-*.md、career/testcase-mapping.md | 简历、用例映射(含个人信息与公司细节) | 永不公开,.gitignore 已排除 |
 
 ## 快速开始
 
@@ -36,7 +40,7 @@ python labs/uds_flash_demo.py
 ## 两条主线
 
 - **学习主线**:career/roadmap-8weeks.md,从 CAN 到 UDS 到电池 Pack,8 周闭环。
-- **求职主线**:简历与面试话术在 career/ 下,面试必答题的答案全部写成了口语稿。
+- **求职主线**:简历与面试话术在 career/ 下(私有),面试必答题的答案全部写成了口语稿。
 
 ## 声明
 
