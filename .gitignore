@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 venv/
 career/resume-*.md
+career/testcase-mapping.md
